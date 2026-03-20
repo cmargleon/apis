@@ -1,0 +1,239 @@
+:root {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: #f7f4ea;
+  background:
+    radial-gradient(circle at top left, rgba(255, 193, 133, 0.22), transparent 28%),
+    radial-gradient(circle at right, rgba(66, 135, 245, 0.2), transparent 26%),
+    linear-gradient(135deg, #111318 0%, #191d25 42%, #20150f 100%);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.8rem 1.1rem;
+  background: linear-gradient(135deg, #ffb36b, #ff7a59);
+  color: #111318;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.page-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0 72px;
+}
+
+.hero {
+  padding: 1.5rem;
+}
+
+.eyebrow,
+.section-label,
+.api-url {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  color: #f8c77d;
+}
+
+.hero h1,
+.panel h2 {
+  margin: 0;
+  font-family: "Space Grotesk", "IBM Plex Sans", sans-serif;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 8vw, 5.4rem);
+  line-height: 0.95;
+  max-width: 8ch;
+}
+
+.hero-copy {
+  max-width: 48rem;
+  color: #cfcfcf;
+}
+
+.hero-actions,
+.panel-header {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.panel {
+  background: rgba(9, 12, 18, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 1.25rem;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.test-row {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: #e8e2d1;
+  font-weight: 600;
+}
+
+.status-pill.ok {
+  background: rgba(94, 214, 146, 0.14);
+  border-color: rgba(94, 214, 146, 0.38);
+  color: #9df0be;
+}
+
+.status-pill.fail {
+  background: rgba(255, 103, 103, 0.14);
+  border-color: rgba(255, 103, 103, 0.35);
+  color: #ffb1b1;
+}
+
+.config-line {
+  margin: 1rem 0 0.5rem;
+  color: #f7f4ea;
+}
+
+.helper-copy {
+  margin: 0;
+  color: #cfcfcf;
+}
+
+.vision-box {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.upload-field {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+
+.upload-field span {
+  color: #f7f4ea;
+}
+
+.upload-field input,
+.upload-field textarea {
+  width: 100%;
+  padding: 0.8rem 0.95rem;
+  color: #f7f4ea;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+}
+
+.upload-field input::file-selector-button {
+  margin-right: 0.75rem;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.55rem 0.85rem;
+  background: rgba(255, 179, 107, 0.18);
+  color: #f8c77d;
+}
+
+.image-preview {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  max-height: 320px;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.file-label {
+  color: #cfcfcf;
+  word-break: break-word;
+}
+
+.response-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.response-box p:last-child {
+  margin-bottom: 0;
+  white-space: pre-wrap;
+}
+
+.inline-error {
+  margin: 1rem 0 0;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  background: rgba(255, 103, 103, 0.14);
+  border: 1px solid rgba(255, 103, 103, 0.35);
+  color: #ffd1d1;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.error-banner {
+  margin: 0 0 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  background: rgba(255, 103, 103, 0.14);
+  border: 1px solid rgba(255, 103, 103, 0.35);
+}
+
+@media (max-width: 840px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-shell {
+    width: min(100% - 24px, 1120px);
+    padding-top: 28px;
+  }
+}
